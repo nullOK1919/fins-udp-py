@@ -1,4 +1,4 @@
-# finsudp
+﻿# finsudp
 
 A small, dependency-free **FINS/UDP client for Omron PLCs**, written in pure Python (3.9+).
 
@@ -40,7 +40,7 @@ and `src_node` is the node number of the computer.
 
 Implemented: memory area read (`01 01`) and write (`01 02`), word and bit access.
 The test suite runs against an in-process simulator (`tests/fake_plc.py`) that checks
-the frame layout; it has not been validated against every PLC model.
+the frame layout. Word and bit reads have also been confirmed against a real Omron PLC over FINS/UDP; write access and other PLC models are untested.
 Use at your own risk on real equipment, and read before you write.
 
 ## Development
